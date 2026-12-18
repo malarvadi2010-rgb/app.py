@@ -1,8 +1,3 @@
-# app.py
-#simple game
-# app.py
-# Simple Rock Paper Scissors Game
-# app.py
 # simple game
 from flask import Flask, jsonify, request
 import random
