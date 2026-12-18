@@ -63,7 +63,7 @@ def play():
     if player not in MOVES:
         return jsonify(error="Invalid move"), 400
 
-    computer = random.choice(MOVES)
+ computer = random.choice(MOVES)
     if player == computer:
         outcome = "draw"
     elif BEATS[player] == computer:
@@ -71,7 +71,7 @@ def play():
     else:
         outcome = "lose"
 
-    return jsonify(player=player, computer=computer, outcome=outcome)
+   return jsonify(player=player, computer=computer, outcome=outcome)
 
 if __name__ == "__main__":
     app.run(debug=True)
